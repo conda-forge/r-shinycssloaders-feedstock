@@ -3,7 +3,7 @@
 
 package:
   name: r-shinycssloaders
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 038ad76024e6b38dcc9bbe22aa07a58034bc8410ad25329bdc4db42203e2ef70
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
